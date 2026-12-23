@@ -1,4 +1,4 @@
-﻿[package]
+[package]
 name = "ai-quota-widget"
 version = "0.1.0"
 description = "Local-first, ultra-compact desktop AI usage monitor widget"
