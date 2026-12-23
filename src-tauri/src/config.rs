@@ -292,14 +292,10 @@ pub fn is_invalid_empty_snapshot(snap: &ProviderSnapshot) -> bool {
             && m.reset_at.is_none()
             && (m.reset_label.is_empty() || m.reset_label == "--")
     });
-    if all_zero_no_reset
+    all_zero_no_reset
         && snap.schema_version < 2
         && snap.source_mode != "cli"
         && snap.source_mode != "cli_compat"
-    {
-        return true;
-    }
-    false
 }
 
 pub fn sanitize_cached_snapshots(map: &mut HashMap<String, ProviderSnapshot>) -> bool {
