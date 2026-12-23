@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-submit-webview-snapshot"
+description = "Enables the submit_webview_snapshot command without any pre-configured scope."
+commands.allow = ["submit_webview_snapshot"]
+
+[[permission]]
+identifier = "deny-submit-webview-snapshot"
+description = "Denies the submit_webview_snapshot command without any pre-configured scope."
+commands.deny = ["submit_webview_snapshot"]

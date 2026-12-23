@@ -1,0 +1,33 @@
+﻿[package]
+name = "ai-quota-widget"
+version = "0.1.0"
+description = "Local-first, ultra-compact desktop AI usage monitor widget"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/USIA2525/ai-quota-widget"
+keywords = ["ai", "quota", "usage", "widget", "tauri"]
+categories = ["gui", "command-line-utilities"]
+
+[lib]
+name = "ai_quota_widget_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon", "image-png"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "sync", "process"] }
+chrono = { version = "0.4", features = ["serde"] }
+dirs = "6"
+walkdir = "2"
+regex = "1"
+url = "2"
+getrandom = "0.3"
+sysinfo = { version = "0.33", default-features = false, features = ["system"] }
+keyring = { version = "3", features = ["windows-native", "sync-secret-service", "apple-native", "crypto-rust"] }
+
+[target.'cfg(windows)'.dependencies]
+winreg = "0.55"

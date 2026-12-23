@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-trigger-background-sync-now"
+description = "Enables the trigger_background_sync_now command without any pre-configured scope."
+commands.allow = ["trigger_background_sync_now"]
+
+[[permission]]
+identifier = "deny-trigger-background-sync-now"
+description = "Denies the trigger_background_sync_now command without any pre-configured scope."
+commands.deny = ["trigger_background_sync_now"]
